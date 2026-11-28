@@ -1,0 +1,9 @@
+# Agentware Hackathon — project descriptor
+# (per the dev.to announcement's expected repo anatomy:
+#  selected track + one-line project pitch)
+
+track = "Developer Workflow"
+project = "NightWatch CI"
+pitch = "An unattended failed-build first responder: classifies CI failures, verifies fixes in a sandbox, and stops on command."
+team = "Yusuf (solo), agent-assisted build by Jon"
+license = "MIT"

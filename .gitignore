@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+demo_workspace/
+nightwatch_workspace/
+*.egg-info/
+.env
+KILL
+workspaces/
